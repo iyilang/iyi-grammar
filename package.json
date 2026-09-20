@@ -1,0 +1,36 @@
+{
+  "name": "iyi-grammar",
+  "version": "0.1.0",
+  "private": false,
+  "description": "TextMate grammar for iyi, a fork of Crystal whose unit of compilation is the module.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jwaldrip/iyi-grammar.git"
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "iyi",
+        "aliases": [
+          "iyi"
+        ],
+        "extensions": [
+          ".iyi"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "iyi",
+        "scopeName": "source.iyi",
+        "path": "./syntaxes/iyi.tmLanguage.json"
+      }
+    ]
+  },
+  "devDependencies": {
+    "vscode-textmate": "^9.0.0",
+    "vscode-oniguruma": "^2.0.1"
+  }
+}
