@@ -39,24 +39,23 @@ bun install
 bun bench/tokenize.mjs path/to/iyi/samples/iyi/*.iyi path/to/iyi/src/std/*.iyi
 ```
 
-Measured over 93 files and 324,128 tokens from the iyi repository, and the
-check is load-bearing: with the seven added rules removed, so that it is the
-Crystal baseline, it exits 1 and reports `pub`, `impl` and `import` arriving as
-bare `source.iyi`. It also exits 1 when given no files, so a run that reads
-nothing cannot report success.
+Last measured over 150 files and 1,230,465 tokens from the iyi repository's
+samples and std. The check is load-bearing: with the seven added rules removed,
+so that it is the Crystal baseline, it exits 1 and reports `pub`, `impl` and
+`import` arriving as bare `source.iyi`. It also exits 1 when given no files, so
+a run that reads nothing cannot report success.
 
 ## Status with GitHub Linguist
 
-Not submitted, and not submittable yet. Linguist requires at least 2000 files
-per extension indexed in the last year across a reasonable distribution of
-distinct repositories, and explicitly closes PRs for new languages below that
-bar. `.iyi` is currently confined to the `iyilang` organisation. This grammar is
-the prerequisite that can be built ahead of that threshold; the usage cannot be
-manufactured.
+Submitted as
+[github-linguist/linguist#8424](https://github.com/github-linguist/linguist/pull/8424),
+open as of 2026-12-23. Linguist requires about 2000 files per extension indexed
+in the last year, spread across distinct owners, and most `.iyi` files are still
+the `iyilang` organisation's. The usage cannot be manufactured.
 
-Until then, GitHub renders `.iyi` as Crystal through `.gitattributes` in the iyi
-repository, and this grammar is usable directly in any TextMate-compatible
-editor.
+Until then, GitHub renders `.iyi` as Crystal through a `.gitattributes` line,
+`*.iyi linguist-language=Crystal`, and this grammar is usable directly in any
+TextMate-compatible editor.
 
 ## Licence
 
