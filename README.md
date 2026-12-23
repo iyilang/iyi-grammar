@@ -53,9 +53,8 @@ open as of 2026-12-23. Linguist requires about 2000 files per extension indexed
 in the last year, spread across distinct owners, and most `.iyi` files are still
 the `iyilang` organisation's. The usage cannot be manufactured.
 
-Until then, GitHub renders `.iyi` as Crystal through a `.gitattributes` line,
-`*.iyi linguist-language=Crystal`, and this grammar is usable directly in any
-TextMate-compatible editor.
+Until then, GitHub renders `.iyi` as plain text. This grammar is usable directly
+in any TextMate-compatible editor.
 
 ## Licence
 
